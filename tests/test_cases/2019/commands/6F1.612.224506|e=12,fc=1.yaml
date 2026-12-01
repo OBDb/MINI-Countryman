@@ -4,5 +4,8 @@ test_cases:
     COUNTRYMAN_OIL_TEMP: 0
   response: 612F1056245060000
 - expected_values:
+    COUNTRYMAN_OIL_TEMP: 3
+  response: 612F105624506031E
+- expected_values:
     COUNTRYMAN_OIL_TEMP: 10
   response: 612F1056245060A49
