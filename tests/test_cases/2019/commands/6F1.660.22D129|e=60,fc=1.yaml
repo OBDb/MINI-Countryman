@@ -6,3 +6,9 @@ test_cases:
   response: |-
     660F1100B62D129FFFF
     660F1210BEAFFFFFFFF
+- expected_values:
+    COUNTRYMAN_BC_AVG_SPD: 31.9
+    COUNTRYMAN_BC_RANGE: 6553
+  response: |-
+    660F1100B62D129FFFF
+    660F1210C76FFFFFFFF
