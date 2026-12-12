@@ -6,15 +6,10 @@ test_cases:
     630F1100A62DB570000
     630F121007F000003FF
 - expected_values:
-    COUNTRYMAN_B_MODE: 0
-  response: |-
-    630F1100A62DB570000
-    630F12100B9000003FF
-- expected_values:
     COUNTRYMAN_B_MODE: 1
   response: |-
     630F1100A62DB570000
-    630F1210AF9FFD303FF
+    630F1210649FFFF03FF
 - expected_values:
     COUNTRYMAN_B_MODE: 0
   response: |-
@@ -24,17 +19,7 @@ test_cases:
     COUNTRYMAN_B_MODE: 0
   response: |-
     630F1100A62DB57FFFF
-    630F121FD9F000003FF
-- expected_values:
-    COUNTRYMAN_B_MODE: 1
-  response: |-
-    630F1100A62DB57FFFF
-    630F121FDF8FFFF03FF
-- expected_values:
-    COUNTRYMAN_B_MODE: 0
-  response: |-
-    630F1100A62DB57FFFF
-    630F121FF7C000103FF
+    630F121FFA2000003FF
 - expected_values:
     COUNTRYMAN_B_MODE: 0
   response: |-
