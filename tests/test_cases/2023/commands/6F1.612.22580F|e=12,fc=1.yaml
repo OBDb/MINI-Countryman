@@ -4,6 +4,9 @@ test_cases:
     COUNTRYMAN_IAT_DME: 20.25
   response: 612F10462580F5B
 - expected_values:
+    COUNTRYMAN_IAT_DME: 27
+  response: 612F10462580F64
+- expected_values:
     COUNTRYMAN_IAT_DME: 30
   response: 612F10462580F68
 - expected_values:

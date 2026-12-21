@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_INT_MANIFOLD_P_P: 100.8125
+  response: 612F1056257CA64D0
+- expected_values:
+    COUNTRYMAN_INT_MANIFOLD_P_P: 100.84375
+  response: 612F1056257CA64D8
+- expected_values:
+    COUNTRYMAN_INT_MANIFOLD_P_P: 100.86719
+  response: 612F1056257CA64DE
+- expected_values:
+    COUNTRYMAN_INT_MANIFOLD_P_P: 100.89844
+  response: 612F1056257CA64E6

@@ -1,0 +1,8 @@
+command_id: 6F1.612.224A1D|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_BRAKE_BOOSTER_P_SENS_V: 4.14551
+  response: 612F105624A1D0351
+- expected_values:
+    COUNTRYMAN_BRAKE_BOOSTER_P_SENS_V: 4.15039
+  response: 612F105624A1D0352

@@ -10,6 +10,12 @@ test_cases:
     COUNTRYMAN_IGN_ANGLE: 15
   response: 612F1046259FA14
 - expected_values:
+    COUNTRYMAN_IGN_ANGLE: 16.5
+  response: 612F1046259FA16
+- expected_values:
+    COUNTRYMAN_IGN_ANGLE: 18
+  response: 612F1046259FA18
+- expected_values:
     COUNTRYMAN_IGN_ANGLE: 21.75
   response: 612F1046259FA1D
 - expected_values:

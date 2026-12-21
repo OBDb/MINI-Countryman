@@ -1,0 +1,11 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    COUNTRYMAN_PEDAL_POS: 18.54248
+  response: 612F10562480B05EF
+- expected_values:
+    COUNTRYMAN_PEDAL_POS: 28.13721
+  response: 612F10562480B0901

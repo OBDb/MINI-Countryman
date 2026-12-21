@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_ROAD_SLOPE: 3.5
+  response: 612F10562480D0546
+- expected_values:
+    COUNTRYMAN_ROAD_SLOPE: 3.85
+  response: 612F10562480D054D
+- expected_values:
+    COUNTRYMAN_ROAD_SLOPE: 3.9
+  response: 612F10562480D054E
+- expected_values:
+    COUNTRYMAN_ROAD_SLOPE: 4
+  response: 612F10562480D0550

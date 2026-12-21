@@ -1,0 +1,5 @@
+command_id: 6F1.612.224810|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_ROAD_BANK_ANG: -1.3
+  response: 612F10562481004E6

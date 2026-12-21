@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_BOOST_P_SENS: 162.3875
+  response: 612F1056257C132BF

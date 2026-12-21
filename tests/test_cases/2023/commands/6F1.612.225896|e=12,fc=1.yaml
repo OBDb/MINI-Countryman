@@ -1,0 +1,14 @@
+command_id: 6F1.612.225896|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_EGT_BEHIND_CAT: 344.55
+  response: 612F1056258961821
+- expected_values:
+    COUNTRYMAN_EGT_BEHIND_CAT: 417.75
+  response: 612F1056258961AFD
+- expected_values:
+    COUNTRYMAN_EGT_BEHIND_CAT: 547.95
+  response: 612F1056258962013
+- expected_values:
+    COUNTRYMAN_EGT_BEHIND_CAT: 625.75
+  response: 612F105625896231D

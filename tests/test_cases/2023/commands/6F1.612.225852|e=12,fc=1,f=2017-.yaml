@@ -1,0 +1,11 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_BATSENS_BAT_POWER: 6.84
+  response: 612F1056258522866
+- expected_values:
+    COUNTRYMAN_BATSENS_BAT_POWER: 6.86
+  response: 612F1056258522867
+- expected_values:
+    COUNTRYMAN_BATSENS_BAT_POWER: 6.88
+  response: 612F1056258522868

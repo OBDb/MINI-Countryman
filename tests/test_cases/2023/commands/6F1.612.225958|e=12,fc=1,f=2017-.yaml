@@ -1,0 +1,23 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 94.16
+  response: 612F1056259580E59
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 94.36
+  response: 612F1056259580E5B
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 94.46
+  response: 612F1056259580E5C
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 94.66
+  response: 612F1056259580E5E
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 94.96
+  response: 612F1056259580E61
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 95.16
+  response: 612F1056259580E63
+- expected_values:
+    COUNTRYMAN_CYL_HEAD_T_RAW: 95.46
+  response: 612F1056259580E66

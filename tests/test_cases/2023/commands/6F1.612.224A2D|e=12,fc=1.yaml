@@ -4,6 +4,9 @@ test_cases:
     COUNTRYMAN_MAP: 91.91406
   response: 612F105624A2D2DF5
 - expected_values:
+    COUNTRYMAN_MAP: 91.97656
+  response: 612F105624A2D2DFD
+- expected_values:
     COUNTRYMAN_MAP: 94.07031
   response: 612F105624A2D2F09
 - expected_values:

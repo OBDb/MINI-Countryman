@@ -1,0 +1,5 @@
+command_id: 6F1.612.225826|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_THROTTLE_VLV_ANG_1: 1.17647
+  response: 612F10562582603E1

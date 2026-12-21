@@ -1,0 +1,17 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_FUEL_T: 79.5
+  response: 612F104624AD5AA
+- expected_values:
+    COUNTRYMAN_FUEL_T: 81
+  response: 612F104624AD5AC
+- expected_values:
+    COUNTRYMAN_FUEL_T: 81.75
+  response: 612F104624AD5AD
+- expected_values:
+    COUNTRYMAN_FUEL_T: 82.5
+  response: 612F104624AD5AE
+- expected_values:
+    COUNTRYMAN_FUEL_T: 83.25
+  response: 612F104624AD5AF

@@ -1,0 +1,8 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_OIL_TEMP_V2: 85
+  response: 612F10462582291
+- expected_values:
+    COUNTRYMAN_OIL_TEMP_V2: 103
+  response: 612F104625822A3

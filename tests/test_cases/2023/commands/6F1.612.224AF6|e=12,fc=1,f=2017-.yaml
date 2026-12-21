@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AF6|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_GEARBOX_T_80_109: 13.09662
+  response: 612F105624AF62187

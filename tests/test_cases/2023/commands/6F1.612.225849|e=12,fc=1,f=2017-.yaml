@@ -1,0 +1,8 @@
+command_id: 6F1.612.225849|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_LAMBDA_PROBE_V: 0.60156
+  response: 612F1056258490148
+- expected_values:
+    COUNTRYMAN_LAMBDA_PROBE_V: 0.60645
+  response: 612F1056258490149

@@ -1,0 +1,5 @@
+command_id: 6F1.612.224606|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_BAT_CURRENT: 6.88
+  response: 612F1056246060A1A

@@ -1,0 +1,20 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E1
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E2
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E4
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E5
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E6
+- expected_values:
+    COUNTRYMAN_T_CTRL_UNIT: 0.01953
+  response: 612F10562584101E7

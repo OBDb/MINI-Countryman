@@ -1,0 +1,23 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 2.96265
+  response: 612F1056259E825EC
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 2.98584
+  response: 612F1056259E82638
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 3.01758
+  response: 612F1056259E826A0
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 3.0481
+  response: 612F1056259E82704
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 3.06885
+  response: 612F1056259E82748
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 3.08838
+  response: 612F1056259E82788
+- expected_values:
+    COUNTRYMAN_MEDIUM_V_RAIL_P_SENS: 3.10913
+  response: 612F1056259E827CC

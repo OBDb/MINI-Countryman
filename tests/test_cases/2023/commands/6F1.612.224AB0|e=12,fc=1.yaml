@@ -1,26 +1,11 @@
 command_id: 6F1.612.224AB0|e=12,fc=1
 test_cases:
 - expected_values:
-    COUNTRYMAN_BOOST_P_SET: 101.58594
-  response: 612F105624AB06596
+    COUNTRYMAN_BOOST_P_SET: 100.84766
+  response: 612F105624AB064D9
 - expected_values:
-    COUNTRYMAN_BOOST_P_SET: 101.625
-  response: 612F105624AB065A0
-- expected_values:
-    COUNTRYMAN_BOOST_P_SET: 101.66016
-  response: 612F105624AB065A9
-- expected_values:
-    COUNTRYMAN_BOOST_P_SET: 101.67188
-  response: 612F105624AB065AC
-- expected_values:
-    COUNTRYMAN_BOOST_P_SET: 101.71094
-  response: 612F105624AB065B6
-- expected_values:
-    COUNTRYMAN_BOOST_P_SET: 104.71094
-  response: 612F105624AB068B6
+    COUNTRYMAN_BOOST_P_SET: 100.92188
+  response: 612F105624AB064EC
 - expected_values:
     COUNTRYMAN_BOOST_P_SET: 105.34766
   response: 612F105624AB06959
-- expected_values:
-    COUNTRYMAN_BOOST_P_SET: 105.38672
-  response: 612F105624AB06963

@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFB|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_AAT_3_19_DEGREES: 8.49304
+  response: 612F105624AFB15BE

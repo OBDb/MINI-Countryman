@@ -13,6 +13,12 @@ test_cases:
     COUNTRYMAN_IGN_TIMING_2: 14.5
   response: 612F105624A4A0091
 - expected_values:
+    COUNTRYMAN_IGN_TIMING_2: 18
+  response: 612F105624A4A00B4
+- expected_values:
+    COUNTRYMAN_IGN_TIMING_2: 19.5
+  response: 612F105624A4A00C3
+- expected_values:
     COUNTRYMAN_IGN_TIMING_2: 20.1
   response: 612F105624A4A00C9
 - expected_values:

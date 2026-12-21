@@ -1,0 +1,17 @@
+command_id: 6F1.612.225882|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_ENG_STARTING_T: -37.5
+  response: 612F1056258820E5C
+- expected_values:
+    COUNTRYMAN_ENG_STARTING_T: -37.5
+  response: 612F1056258820E5E
+- expected_values:
+    COUNTRYMAN_ENG_STARTING_T: -37.5
+  response: 612F1056258820E61
+- expected_values:
+    COUNTRYMAN_ENG_STARTING_T: -37.5
+  response: 612F1056258820E62
+- expected_values:
+    COUNTRYMAN_ENG_STARTING_T: -37.5
+  response: 612F1056258820E63

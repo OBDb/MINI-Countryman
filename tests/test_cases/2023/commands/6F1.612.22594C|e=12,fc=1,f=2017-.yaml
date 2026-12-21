@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_FUEL_T_SENS_MODEL_OR: -37.5
+  response: 612F10562594C0E73
+- expected_values:
+    COUNTRYMAN_FUEL_T_SENS_MODEL_OR: -37.5
+  response: 612F10562594C0E7A
+- expected_values:
+    COUNTRYMAN_FUEL_T_SENS_MODEL_OR: -37.5
+  response: 612F10562594C0E82
