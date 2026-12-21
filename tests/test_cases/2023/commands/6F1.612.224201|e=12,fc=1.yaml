@@ -1,8 +1,11 @@
 command_id: 6F1.612.224201|e=12,fc=1
 test_cases:
 - expected_values:
-    COUNTRYMAN_BARO: 101.59766
-  response: 612F1056242016599
+    COUNTRYMAN_BARO: 100.85547
+  response: 612F10562420164DB
 - expected_values:
-    COUNTRYMAN_BARO: 101.72656
-  response: 612F10562420165BA
+    COUNTRYMAN_BARO: 100.93359
+  response: 612F10562420164EF
+- expected_values:
+    COUNTRYMAN_BARO: 101.03906
+  response: 612F105624201650A

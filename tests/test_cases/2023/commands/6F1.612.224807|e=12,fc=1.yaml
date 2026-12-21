@@ -1,0 +1,11 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_RPM: 0
+  response: 612F1056248070000
+- expected_values:
+    COUNTRYMAN_RPM: 1659
+  response: 612F1056248070CF6
+- expected_values:
+    COUNTRYMAN_RPM: 2144
+  response: 612F10562480710C0

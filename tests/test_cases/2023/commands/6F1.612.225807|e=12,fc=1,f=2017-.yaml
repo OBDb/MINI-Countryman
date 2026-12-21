@@ -1,0 +1,5 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_LAMBDA_CTRL_ADPT_1: 0.987
+  response: 612F1056258077E55

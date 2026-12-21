@@ -1,0 +1,5 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_TGT_ECCENTRIC_ANG: 254
+  response: 612F10562589E09EC

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22573C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_P_DIFF_BEFORE: 0.30469
+  response: 612F10562573C0027

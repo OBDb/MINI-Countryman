@@ -1,0 +1,14 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_ECT_SENS_SIG_V: 18.6084
+  response: 612F1056258500EE3
+- expected_values:
+    COUNTRYMAN_ECT_SENS_SIG_V: 18.73047
+  response: 612F1056258500EFC
+- expected_values:
+    COUNTRYMAN_ECT_SENS_SIG_V: 18.84766
+  response: 612F1056258500F14
+- expected_values:
+    COUNTRYMAN_ECT_SENS_SIG_V: 18.96484
+  response: 612F1056258500F2C

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_IBS_VOLTAGE: 12.362
+  response: 612F105625853304A
+- expected_values:
+    COUNTRYMAN_IBS_VOLTAGE: 12.564
+  response: 612F1056258533114
+- expected_values:
+    COUNTRYMAN_IBS_VOLTAGE: 13.02
+  response: 612F10562585332DC
+- expected_values:
+    COUNTRYMAN_IBS_VOLTAGE: 14.613
+  response: 612F1056258533915

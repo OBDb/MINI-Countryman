@@ -1,0 +1,5 @@
+command_id: 6F1.612.2255A8|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_STAT_TERMINAL_15_3: 0
+  response: 612F1046255A800

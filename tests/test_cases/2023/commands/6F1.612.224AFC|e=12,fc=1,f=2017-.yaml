@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFC|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_AAT_20_29_DEGREES: 60.0769
+  response: 612F105624AFC99CC

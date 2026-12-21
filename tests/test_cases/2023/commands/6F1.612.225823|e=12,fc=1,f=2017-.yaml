@@ -1,0 +1,20 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 509
+  response: 612F10562582301FD
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 559
+  response: 612F105625823022F
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 609
+  response: 612F1056258230261
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 644
+  response: 612F1056258230284
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 678
+  response: 612F10562582302A6
+- expected_values:
+    COUNTRYMAN_SHUTDOWN_TIME: 713
+  response: 612F10562582302C9

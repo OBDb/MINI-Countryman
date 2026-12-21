@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583B|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_FUEL_TANK2: 6
+  response: 612F10462583B06
+- expected_values:
+    COUNTRYMAN_FUEL_TANK2: 7
+  response: 612F10462583B07
+- expected_values:
+    COUNTRYMAN_FUEL_TANK2: 8
+  response: 612F10462583B08

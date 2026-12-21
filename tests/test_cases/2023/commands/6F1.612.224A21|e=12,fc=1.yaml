@@ -1,0 +1,8 @@
+command_id: 6F1.612.224A21|e=12,fc=1
+test_cases:
+- expected_values:
+    COUNTRYMAN_COOLANT_FILT: 90.55
+  response: 612F105624A210E35
+- expected_values:
+    COUNTRYMAN_COOLANT_FILT: 105.15
+  response: 612F105624A210EC7

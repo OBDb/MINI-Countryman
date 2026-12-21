@@ -1,0 +1,20 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.012
+  response: 612F10562460E80EB
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.104
+  response: 612F10562460E8102
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.168
+  response: 612F10562460E8112
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.236
+  response: 612F10562460E8123
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.328
+  response: 612F10562460E813A
+- expected_values:
+    COUNTRYMAN_DIST_STARTING: 32.464
+  response: 612F10562460E815C

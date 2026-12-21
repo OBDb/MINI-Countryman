@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_VARIABLE_VLV_TIM_MOTOR: 7.37915
+  response: 612F10562587B04B9

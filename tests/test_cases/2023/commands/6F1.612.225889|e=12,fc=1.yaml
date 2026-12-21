@@ -4,6 +4,9 @@ test_cases:
     COUNTRYMAN_LAMBDA: 0.9817
   response: 612F1056258890FB5
 - expected_values:
+    COUNTRYMAN_LAMBDA: 0.9861
+  response: 612F1056258890FC7
+- expected_values:
     COUNTRYMAN_LAMBDA: 0.98903
   response: 612F1056258890FD3
 - expected_values:

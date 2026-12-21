@@ -16,6 +16,12 @@ test_cases:
     COUNTRYMAN_LOAD: 23.25
   response: 612F1046258131F
 - expected_values:
+    COUNTRYMAN_LOAD: 28.5
+  response: 612F10462581326
+- expected_values:
+    COUNTRYMAN_LOAD: 29.25
+  response: 612F10462581327
+- expected_values:
     COUNTRYMAN_LOAD: 30
   response: 612F10462581328
 - expected_values:

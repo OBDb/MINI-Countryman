@@ -1,0 +1,7 @@
+command_id: 6F1.612.225885|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    COUNTRYMAN_KNOCK_V_CYL_2: 0
+  response: |-
+    612F110076258850000
+    612F121CD73FFFFFFFF
